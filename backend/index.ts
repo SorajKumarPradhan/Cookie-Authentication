@@ -23,7 +23,7 @@ app.use(express.json());
 app.use(
   cors({
     credentials: true,
-    origin: "http://localhost:5713",
+    origin: "http://localhost:5173",
   }),
 );
 app.get("/health", (req, res) => {
